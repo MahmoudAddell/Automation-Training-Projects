@@ -1,0 +1,25 @@
+{
+  "product1":
+   {
+  "name": "Men Tshirt",
+  "price": "Rs. 400",
+  "quantity": "1",
+  "total": "Rs. 400"
+   },
+  "searchedproduct":
+{
+  "name": "Pure Cotton V-Neck T-Shirt",
+  "price": "Rs. 1299",
+  "quantity": "1",
+  "total": "Rs. 1299"
+},
+  "search_product": "tshirt",
+
+  "messages":
+  {
+    "addToCartSuccess": "Your product has been added to cart."
+  }
+
+
+
+}

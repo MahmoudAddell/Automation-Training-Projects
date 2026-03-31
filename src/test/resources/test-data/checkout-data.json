@@ -1,0 +1,49 @@
+{"address":
+{
+  "name1": "address_delivery",
+  "name2": "address_invoice"
+},
+  "titleMale": "Mr",
+  "titleFemale": "Mrs",
+  "name": "automationcheckout",
+  "email": "mnbkcheckout_",
+  "password": "123456",
+  "day": "22",
+  "month":"February",
+  "year": "1998",
+  "firstName":"automation-firstname",
+  "lastName": "testing-lastname",
+  "company":"abcdefg",
+  "address1": "asdsad",
+  "address2":"asdsad",
+  "country": "Canada",
+  "state":"california",
+  "city": "dsad",
+  "zipcode":"12345",
+  "mobileNumber": "0111111111",
+  "product":
+   {
+  "name": "Men Tshirt",
+  "price": "Rs. 400",
+  "quantity": "1",
+  "total": "Rs. 400",
+     "totalaprice":"Rs. 400"
+   },
+   "card":
+   {
+     "name": "Automation TestCard",
+     "number": "4111111111111111",
+     "cvc": "123",
+     "exmonth": "09",
+     "exyear": "2030"
+   },
+  "messages":
+  {
+    "addToCartSuccess": "Your product has been added to cart.",
+    "successMessage": "ORDER PLACED!"
+  },
+  "invoiceName": "invoice.txt"
+
+
+
+}

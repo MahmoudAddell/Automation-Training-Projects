@@ -1,0 +1,24 @@
+{
+
+  "product":
+{
+  "name": "Pure Cotton V-Neck T-Shirt",
+  "price": "Rs. 1299",
+  "quantity": "1",
+  "total": "Rs. 1299"
+},
+  "review":{
+    "name": "Automation tester",
+    "email": "abcd@example.com",
+    "review": "Good job Keep Working"
+
+  },
+
+  "messages":
+  {
+    "review": "Thank you for your review."
+  }
+
+
+
+}
