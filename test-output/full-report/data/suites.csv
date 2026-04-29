@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"run a testcase to verify that user can login with valid credentials, and validate the username label after login, then delete the user using API","8899","ValidLoginTC","Default Suite","2026-04-05","passed","2026-04-05","com.automationexercises.tests.UI.LoginTest","Pt_F","com.automationexercises.tests.UI.LoginTest","ValidLoginTC"

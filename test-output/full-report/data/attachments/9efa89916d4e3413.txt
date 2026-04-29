@@ -1,0 +1,41 @@
+[DEBUG]- [05-04-2026 01:18:02] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\tech shop\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml"
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.listeners.TestNGListeners] - Test execution started.
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.FileUtils] - Directory deleted: E:\Pt_F\test-output\Logs\logs.log
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.listeners.TestNGListeners] - directory Clean finished.
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.FileUtils] - Directory created: E:\Pt_F\test-output\screenshots
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.FileUtils] - Directory created: E:\Pt_F\src\test\resources\downloads
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.listeners.TestNGListeners] - directory Create finished.
+[INFO]- [05-04-2026 01:18:03] [main] [com.automationexercises.listeners.TestNGListeners] - properties loaded successfully.
+[INFO]- [05-04-2026 01:18:04] [main] [com.automationexercises.Utils.report.AllureEnvironmentManager] - Allure environment variables have been set successfully.
+[INFO]- [05-04-2026 01:18:05] [main] [com.automationexercises.Utils.report.AllureBinaryManager] - Allure binary already exists. Skipping download.
+[INFO]- [05-04-2026 01:18:05] [main] [com.automationexercises.listeners.TestNGListeners] - Allure environment variables set successfully.
+[INFO]- [05-04-2026 01:18:06] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\tech shop\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+[INFO]- [05-04-2026 01:18:06] [main] [com.automationexercises.drivers.GUIdriver] - Browser type from properties: Edge
+[INFO]- [05-04-2026 01:18:06] [main] [com.automationexercises.drivers.GUIdriver] - Initializing driver for browser: EDGE
+[INFO]- [05-04-2026 01:18:12] [main] [com.automationexercises.Utils.actions.BrowserActions] - Navigating to: http://automationexercise.com/
+[INFO]- [05-04-2026 01:18:13] [main] [com.automationexercises.listeners.TestNGListeners] - Starting test: ValidLoginTC
+[DEBUG]- [05-04-2026 01:18:15] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[DEBUG]- [05-04-2026 01:18:15] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[DEBUG]- [05-04-2026 01:18:15] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[DEBUG]- [05-04-2026 01:18:15] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['firstName']
+[DEBUG]- [05-04-2026 01:18:15] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['lastName']
+[INFO]- [05-04-2026 01:18:17] [main] [com.automationexercises.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO]- [05-04-2026 01:18:19] [main] [com.automationexercises.Utils.actions.BrowserActions] - Navigating to: http://automationexercise.com//login
+[DEBUG]- [05-04-2026 01:18:19] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[INFO]- [05-04-2026 01:18:19] [main] [com.automationexercises.Utils.actions.ElementActions] - Typed text:  mnbk_1775344686036@example.com  into element:  By.cssSelector: [data-qa="login-email"]
+[DEBUG]- [05-04-2026 01:18:19] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[INFO]- [05-04-2026 01:18:19] [main] [com.automationexercises.Utils.actions.ElementActions] - Typed text:  123456  into element:  By.cssSelector: [data-qa="login-password"]
+[INFO]- [05-04-2026 01:18:20] [main] [com.automationexercises.Utils.actions.ElementActions] - Clicked on element:  By.cssSelector: [data-qa="login-button"]
+[DEBUG]- [05-04-2026 01:18:20] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['name']
+[INFO]- [05-04-2026 01:18:20] [main] [com.automationexercises.Utils.actions.ElementActions] - Got text:  automationtesting  from element:  By.tagName: b
+[INFO]- [05-04-2026 01:18:20] [main] [com.automationexercises.pages.components.NavigationBarComponent] - Actual username: automationtesting
+[DEBUG]- [05-04-2026 01:18:20] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['email']
+[DEBUG]- [05-04-2026 01:18:20] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['password']
+[INFO]- [05-04-2026 01:18:21] [main] [com.automationexercises.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO]- [05-04-2026 01:18:22] [main] [com.automationexercises.media.ScreenshotManager] - Screenshot captured: test-output\screenshots\passed_ValidLoginTC2026-04-05_01-18-22.png

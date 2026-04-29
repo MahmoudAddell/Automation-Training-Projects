@@ -1,0 +1,1 @@
+{"uuid":"c732bcc7-fec4-4f8e-a221-c32b4650cf22","name":"com.automationexercises.tests.UI.LoginTest","children":["01006eaf-6168-4775-ac20-7129c91f0976"],"befores":[{"name":"PreTestRun","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1775344686183,"stop":1775344686219}],"afters":[],"start":1775344686126,"stop":1775344702526}
